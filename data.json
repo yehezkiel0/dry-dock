@@ -1,0 +1,139 @@
+{
+  "docks": [
+    {
+      "id": "DD-2025-001",
+      "nama_kapal": "KM Sejahtera",
+      "deskripsi": "Perbaikan rutin lambung dan pengecatan ulang",
+      "lokasi": "Galangan Surabaya",
+      "status": "Dalam Pengerjaan",
+      "tgl_mulai": "2025-02-01",
+      "tgl_selesai": "2025-02-14",
+      "anggaran": 150000000
+    },
+    {
+      "id": "DD-2025-002",
+      "nama_kapal": "MV Bintang Timur",
+      "deskripsi": "Penggantian baling-baling utama",
+      "lokasi": "Galangan Batam",
+      "status": "Perencanaan",
+      "tgl_mulai": "2025-03-10",
+      "tgl_selesai": "2025-03-20",
+      "anggaran": 250000000
+    }
+  ],
+  "specs": [
+    {
+      "code": "HULL-001",
+      "description": "Hull Cleaning & Painting",
+      "category": "Hull",
+      "status": "Active"
+    },
+    {
+      "code": "ENG-023",
+      "description": "Main Engine Overhaul",
+      "category": "Machinery",
+      "status": "Active"
+    },
+    {
+      "code": "ELEC-105",
+      "description": "Switchboard Inspection",
+      "category": "Electrical",
+      "status": "Active"
+    },
+    {
+      "code": "PIP-088",
+      "description": "Ballast Piping Renewal",
+      "category": "Piping",
+      "status": "Active"
+    }
+  ],
+  "workOrders": [
+    {
+      "wo": "WO-2025-001",
+      "dock_id": "DD-2025-001",
+      "title": "Sea Valve Inspection",
+      "type": "Planned",
+      "hours": 24,
+      "spec_code": "HULL-001",
+      "checklist_ids": [
+        2
+      ]
+    },
+    {
+      "wo": "WO-2025-002",
+      "dock_id": "DD-2025-001",
+      "title": "Propeller Polishing",
+      "type": "Planned",
+      "hours": 16,
+      "spec_code": "HULL-001",
+      "checklist_ids": []
+    },
+    {
+      "wo": "WO-2025-003",
+      "dock_id": "DD-2025-002",
+      "title": "Aux Engine #2 Repair",
+      "type": "Unplanned",
+      "hours": 48,
+      "spec_code": "ENG-023",
+      "checklist_ids": [
+        3
+      ]
+    },
+    {
+      "wo": "WO-2025-004",
+      "dock_id": "DD-2025-002",
+      "title": "Anchor Chain Calibration",
+      "type": "Planned",
+      "hours": 8,
+      "spec_code": "PIP-088",
+      "checklist_ids": []
+    },
+    {
+      "wo": "WO-2026-543",
+      "title": "Test",
+      "type": "Planned",
+      "hours": 2,
+      "dock_id": "DD-2025-001",
+      "checklist_ids": []
+    }
+  ],
+  "checklists": [
+    {
+      "id": 2,
+      "name": "Safety Equipment Check",
+      "version": "2.0",
+      "itemsCount": 1,
+      "updated": "Just now",
+      "description": "",
+      "status": "Active",
+      "items": [
+        {
+          "title": "Fire Extinguisher Check",
+          "type": "Inspection Check"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Hot Work Permit Check",
+      "version": "1.0",
+      "itemsCount": 15,
+      "updated": "1 month ago"
+    },
+    {
+      "id": 4,
+      "name": "Test",
+      "description": "",
+      "status": "Active",
+      "version": "1.0",
+      "items": [
+        {
+          "title": "Check test 1",
+          "type": "Inspection Check"
+        }
+      ],
+      "itemsCount": 1,
+      "updated": "Just now"
+    }
+  ]
+}
